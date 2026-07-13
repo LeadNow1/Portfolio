@@ -55,6 +55,7 @@
   - [Deploy and Configure Azure Bastion (SOP)](https://github.com/LeadNow1/Portfolio/blob/0b7d5bef103972488d35ae34fe10eb9c401134ef/Deploy%20an%20Internal%20Load%20Balancer%20in%20Azure%20(SOP).pdf)
   - [Create a Recovery Services Vault in Azure (SOP).pdf](https://github.com/LeadNow1/Portfolio/blob/fd99a62bbf2490d790d847ab2aac8f5ead14f17c/Create%20a%20Recovery%20Services%20Vault%20in%20Azure%20(SOP).pdf)
   - [Create a Backup Vault in Microsoft Azure (SOP).pdf](https://github.com/LeadNow1/Portfolio/blob/3ffc81c987c544621e682ab30fadeb781273d25d/Create%20a%20Backup%20Vault%20in%20Microsoft%20Azure%20(SOP).pdf)
+  - [Backup Azure VMs with Azure Backup Policy (SOP).pdf](https://github.com/LeadNow1/Portfolio/blob/e097817099819197ea834ffee22b8df1cf0620e2/Backup%20Azure%20VMs%20with%20Azure%20Backup%20Policy%20(SOP).pdf)
 
  
 [Check out my Linkedin at]: https://www.linkedin.com/in/william-y-49043760/
