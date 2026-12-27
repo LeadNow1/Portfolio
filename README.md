@@ -4,8 +4,6 @@
   <a>IT Support Engineer, Systems Engineer</a>
 </h1>
 
-<h2>ðŸ‘¨â€ðŸ’» IT Systems Administrator &amp; Scripting Projects:</h2>
-
 <details>
 <summary><b>Bash Scripts</b></summary>
 
