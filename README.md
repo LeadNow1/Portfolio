@@ -16,6 +16,7 @@
   
 - <b> PowerShell Scripts </b>
   - [Offboarding User Script for Azure Active Directory: Remove email, password, groups, license](https://github.com/LeadNow1/Portfolio/blob/main/offboardScript.ps1)
+  - [IT Offboarding User script for Hybrid Active Directory and Microsoft 365 Admin Center](https://github.com/LeadNow1/Portfolio/blob/5faaf3b7a05930ae97b582205f9e700e45d0db2a/Offboard-Employee.ps1)
   - [Install Multiple Software Center Apps on Windows OS script by William Yu](https://github.com/LeadNow1/Portfolio/blob/main/InstallSoftwareCenterApps.ps1)
   - [Network Troubleshoot And Auto Fix Restart script by William Yu](https://github.com/LeadNow1/Portfolio/blob/main/NetworkTroubleshootAutoFix.ps1)
   - [Persistent Network Adapter Setting script by William Yu](https://github.com/LeadNow1/Portfolio/blob/main/PersistentNetworkSettings.ps1)
